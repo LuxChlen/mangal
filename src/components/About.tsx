@@ -5,18 +5,18 @@ const About = () => {
   const features = [
     {
       icon: Flame,
-      title: "Real Charcoal Grilling",
-      description: "We use authentic charcoal grills to achieve that smoky, rich flavor you can't get anywhere else.",
+      title: "Настоящий Гриль на Углях",
+      description: "Мы используем аутентичные грили на древесном угле для достижения того дымного, насыщенного вкуса, который вы не найдете больше нигде.",
     },
     {
       icon: Heart,
-      title: "Made With Love",
-      description: "Every dish is prepared with care using traditional family recipes passed down through generations.",
+      title: "Приготовлено с Любовью",
+      description: "Каждое блюдо готовится с заботой по традиционным семейным рецептам, передаваемым из поколения в поколение.",
     },
     {
       icon: Award,
-      title: "Premium Quality",
-      description: "We source only the finest cuts of meat and freshest ingredients for an unforgettable experience.",
+      title: "Премиальное Качество",
+      description: "Мы отбираем только лучшие куски мяса и самые свежие ингредиенты для незабываемых впечатлений.",
     },
   ];
 
@@ -29,7 +29,7 @@ const About = () => {
             <div className="relative rounded-lg overflow-hidden shadow-2xl">
               <img
                 src={charcoalImage}
-                alt="Charcoal grilling"
+                alt="Гриль на углях"
                 className="w-full h-[500px] object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent"></div>
@@ -39,17 +39,17 @@ const About = () => {
           {/* Content Side */}
           <div className="order-1 lg:order-2 animate-fade-in-up">
             <h2 className="text-4xl md:text-5xl font-bold font-['Playfair_Display'] mb-6 text-foreground">
-              Our Story
+              Наша История
             </h2>
             <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-              FireFlame Grill was born from a passion for authentic grilled cuisine and the desire to 
-              bring traditional shashlik and kebab recipes to our community. Our journey began with 
-              a simple charcoal grill and a family recipe book.
+              FireFlame Grill родился из страсти к аутентичной грильной кухне и желания 
+              принести традиционные рецепты шашлыка и кебаба в наше сообщество. Наш путь 
+              начался с простого угольного гриля и семейной книги рецептов.
             </p>
             <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-              Today, we're proud to serve mouthwatering dishes prepared the old-fashioned way — 
-              over real charcoal flames, with hand-selected meats and spices that create flavors 
-              you'll never forget.
+              Сегодня мы с гордостью подаем аппетитные блюда, приготовленные по старинке — 
+              на настоящем древесном угле, с тщательно отобранным мясом и специями, 
+              создающими вкус, который вы никогда не забудете.
             </p>
 
             <div className="space-y-6">

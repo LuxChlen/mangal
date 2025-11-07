@@ -1,4 +1,10 @@
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import shashlikImage from "@/assets/shashlik-platter.jpg";
 import kebabImage from "@/assets/kebab-variety.jpg";
@@ -7,47 +13,48 @@ import sidesImage from "@/assets/sides.jpg";
 
 const menuCategories = [
   {
-    title: "Shashlik",
-    description: "Traditional marinated meat skewers grilled over charcoal",
+    title: "Шашлык",
+    description:
+      "Традиционные маринованные кусочки мяса, приготовленные на углях",
     image: shashlikImage,
     items: [
-      { name: "Classic Beef Shashlik", price: "$14.99", spicy: false },
-      { name: "Chicken Shashlik", price: "$12.99", spicy: false },
-      { name: "Spicy Lamb Shashlik", price: "$16.99", spicy: true },
-      { name: "Mixed Grill Platter", price: "$24.99", spicy: false },
+      { name: "Классический говяжий шашлык", price: "$14.99", spicy: false },
+      { name: "Куриный шашлык", price: "$12.99", spicy: false },
+      { name: "Острый шашлык из баранины", price: "$16.99", spicy: true },
+      { name: "Ассорти на гриле", price: "$24.99", spicy: false },
     ],
   },
   {
-    title: "Kebabs",
-    description: "Succulent ground meat kebabs with authentic spices",
+    title: "Кебабы",
+    description: "Сочные кебабы из фарша с аутентичными специями",
     image: kebabImage,
     items: [
-      { name: "Beef Lula Kebab", price: "$13.99", spicy: false },
-      { name: "Chicken Kebab", price: "$11.99", spicy: false },
-      { name: "Lamb Kofta", price: "$15.99", spicy: true },
-      { name: "Vegetable Kebab", price: "$9.99", spicy: false },
+      { name: "Говяжий люля-кебаб", price: "$13.99", spicy: false },
+      { name: "Куриный кебаб", price: "$11.99", spicy: false },
+      { name: "Кофта из баранины", price: "$15.99", spicy: true },
+      { name: "Овощной кебаб", price: "$9.99", spicy: false },
     ],
   },
   {
-    title: "Premium Selection",
-    description: "Our chef's special premium cuts and combinations",
+    title: "Премиум выбор",
+    description: "Специальные блюда и лучшие куски мяса от нашего шефа",
     image: lambImage,
     items: [
-      { name: "Ribeye Shashlik", price: "$22.99", spicy: false },
-      { name: "Lamb Chops", price: "$19.99", spicy: false },
-      { name: "Mixed Meat Feast", price: "$32.99", spicy: false },
-      { name: "Whole Grilled Chicken", price: "$24.99", spicy: false },
+      { name: "Рибай шашлык", price: "$22.99", spicy: false },
+      { name: "Бараньи отбивные", price: "$19.99", spicy: false },
+      { name: "Мясной пир на гриле", price: "$32.99", spicy: false },
+      { name: "Цыплёнок гриль целиком", price: "$24.99", spicy: false },
     ],
   },
   {
-    title: "Sides & Extras",
-    description: "Fresh accompaniments to complete your meal",
+    title: "Гарниры и дополнения",
+    description: "Свежие добавки, чтобы завершить ваш ужин",
     image: sidesImage,
     items: [
-      { name: "Grilled Vegetables", price: "$5.99", spicy: false },
-      { name: "Fresh Salad", price: "$4.99", spicy: false },
-      { name: "Hummus & Pita", price: "$6.99", spicy: false },
-      { name: "Garlic Sauce", price: "$2.99", spicy: true },
+      { name: "Овощи на гриле", price: "$5.99", spicy: false },
+      { name: "Свежий салат", price: "$4.99", spicy: false },
+      { name: "Хумус и пита", price: "$6.99", spicy: false },
+      { name: "Чесночный соус", price: "$2.99", spicy: true },
     ],
   },
 ];
@@ -58,10 +65,11 @@ const Menu = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-bold font-['Playfair_Display'] mb-4 text-foreground">
-            Our Menu
+            Наше меню
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Every dish is prepared with love, seasoned to perfection, and grilled over authentic charcoal
+            Каждое блюдо готовится с любовью, приправлено до совершенства и
+            жарится на настоящих углях
           </p>
         </div>
 
@@ -95,14 +103,18 @@ const Menu = () => {
                       className="flex items-center justify-between py-2 border-b border-border last:border-0"
                     >
                       <div className="flex items-center gap-2">
-                        <span className="text-foreground font-medium">{item.name}</span>
+                        <span className="text-foreground font-medium">
+                          {item.name}
+                        </span>
                         {item.spicy && (
                           <Badge variant="destructive" className="text-xs">
-                            Spicy
+                            Острый
                           </Badge>
                         )}
                       </div>
-                      <span className="text-primary font-semibold">{item.price}</span>
+                      <span className="text-primary font-semibold">
+                        {item.price}
+                      </span>
                     </div>
                   ))}
                 </div>

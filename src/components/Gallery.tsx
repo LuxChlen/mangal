@@ -7,12 +7,16 @@ import heroImage from "@/assets/hero-grill.jpg";
 
 const Gallery = () => {
   const images = [
-    { src: shashlikImage, alt: "Shashlik platter", span: "col-span-2 row-span-2" },
-    { src: kebabImage, alt: "Kebab variety", span: "col-span-1" },
-    { src: charcoalImage, alt: "Charcoal grilling", span: "col-span-1" },
-    { src: lambImage, alt: "Lamb kebab", span: "col-span-1" },
-    { src: sidesImage, alt: "Fresh sides", span: "col-span-1" },
-    { src: heroImage, alt: "Grilling over flames", span: "col-span-2" },
+    {
+      src: shashlikImage,
+      alt: "Ассорти шашлыков",
+      span: "col-span-2 row-span-2",
+    },
+    { src: kebabImage, alt: "Разнообразие кебабов", span: "col-span-1" },
+    { src: charcoalImage, alt: "Жарка на углях", span: "col-span-1" },
+    { src: lambImage, alt: "Кебаб из баранины", span: "col-span-1" },
+    { src: sidesImage, alt: "Свежие гарниры", span: "col-span-1" },
+    { src: heroImage, alt: "Готовка на открытом огне", span: "col-span-2" },
   ];
 
   return (
@@ -20,10 +24,11 @@ const Gallery = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-bold font-['Playfair_Display'] mb-4 text-foreground">
-            Gallery
+            Галерея
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            A visual feast of our grilled masterpieces and authentic cooking process
+            Визуальный праздник наших гриль-шедевров и подлинного процесса
+            приготовления
           </p>
         </div>
 

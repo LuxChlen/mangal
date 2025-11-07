@@ -8,23 +8,23 @@ const Contact = () => {
   const contactInfo = [
     {
       icon: MapPin,
-      title: "Location",
-      content: "123 Grill Street, Food District, City 12345",
+      title: "Адрес",
+      content: "ул. Grill 123, кулинарный район, г. Города 12345",
     },
     {
       icon: Phone,
-      title: "Phone",
+      title: "Телефон",
       content: "(555) 123-4567",
     },
     {
       icon: Mail,
-      title: "Email",
+      title: "Электронная почта",
       content: "hello@fireflamegrill.com",
     },
     {
       icon: Clock,
-      title: "Hours",
-      content: "Mon-Sun: 11:00 AM - 10:00 PM",
+      title: "Часы работы",
+      content: "Пн–Вс: 11:00 — 22:00",
     },
   ];
 
@@ -33,10 +33,11 @@ const Contact = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-bold font-['Playfair_Display'] mb-4 text-foreground">
-            Visit Us
+            Приходите к нам
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Come experience the authentic flavors of our charcoal-grilled cuisine
+            Приходите и почувствуйте аутентичные вкусы блюд, приготовленных на
+            древесном угле
           </p>
         </div>
 
@@ -71,39 +72,39 @@ const Contact = () => {
           <Card className="bg-card border-border animate-fade-in-up">
             <CardHeader>
               <CardTitle className="text-2xl font-['Playfair_Display'] text-foreground">
-                Send Us a Message
+                Отправьте нам сообщение
               </CardTitle>
             </CardHeader>
             <CardContent>
               <form className="space-y-4">
                 <div>
                   <Input
-                    placeholder="Your Name"
+                    placeholder="Ваше имя"
                     className="bg-background border-border text-foreground"
                   />
                 </div>
                 <div>
                   <Input
                     type="email"
-                    placeholder="Your Email"
+                    placeholder="Ваш email"
                     className="bg-background border-border text-foreground"
                   />
                 </div>
                 <div>
                   <Input
-                    placeholder="Subject"
+                    placeholder="Тема"
                     className="bg-background border-border text-foreground"
                   />
                 </div>
                 <div>
                   <Textarea
-                    placeholder="Your Message"
+                    placeholder="Сообщение"
                     rows={5}
                     className="bg-background border-border text-foreground resize-none"
                   />
                 </div>
                 <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground">
-                  Send Message
+                  Отправить сообщение
                 </Button>
               </form>
             </CardContent>

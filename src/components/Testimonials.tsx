@@ -4,24 +4,24 @@ import { Star } from "lucide-react";
 const Testimonials = () => {
   const testimonials = [
     {
-      name: "Sarah Mitchell",
+      name: "Сара Митчелл",
       rating: 5,
-      text: "The best shashlik I've had outside of my grandmother's kitchen! The meat is perfectly seasoned and cooked over real charcoal. You can taste the authenticity in every bite.",
+      text: "Лучший шашлык, который я пробовала за пределами кухни моей бабушки! Мясо идеально приправлено и приготовлено на настоящих углях. Настоящий вкус в каждом кусочке.",
     },
     {
-      name: "David Chen",
+      name: "Дэвид Чен",
       rating: 5,
-      text: "FireFlame Grill has become our family's favorite spot. The portions are generous, the flavors are incredible, and the atmosphere is warm and inviting. Highly recommend the mixed grill platter!",
+      text: "FireFlame Grill стал любимым местом нашей семьи. Порции большие, вкус великолепный, атмосфера тёплая и гостеприимная. Очень рекомендую ассорти на гриле!",
     },
     {
-      name: "Maria Rodriguez",
+      name: "Мария Родригес",
       rating: 5,
-      text: "As someone who grew up eating traditional kebabs, I can say this place is the real deal. The quality of the meat and the grilling technique are top-notch. A must-visit!",
+      text: "Я выросла на традиционных кебабах, и могу сказать — это место действительно знает своё дело. Качество мяса и техника жарки — на высшем уровне. Обязательно посетите!",
     },
     {
-      name: "James Wilson",
+      name: "Джеймс Уилсон",
       rating: 5,
-      text: "Absolutely phenomenal! The smoky flavor from the charcoal grill makes all the difference. The staff is friendly, and every dish we tried was outstanding. We'll definitely be back!",
+      text: "Абсолютно восхитительно! Дымный аромат от углей делает всё блюдо особенным. Персонал дружелюбный, и каждое блюдо просто превосходно. Мы обязательно вернёмся!",
     },
   ];
 
@@ -30,10 +30,11 @@ const Testimonials = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-bold font-['Playfair_Display'] mb-4 text-foreground">
-            What Our Customers Say
+            Что говорят наши гости
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Don't just take our word for it — hear from the people who love our food
+            Не верьте нам на слово — послушайте тех, кто уже попробовал нашу
+            кухню
           </p>
         </div>
 
@@ -47,7 +48,10 @@ const Testimonials = () => {
               <CardContent className="pt-6">
                 <div className="flex gap-1 mb-4">
                   {[...Array(testimonial.rating)].map((_, i) => (
-                    <Star key={i} className="w-5 h-5 fill-warm-gold text-warm-gold" />
+                    <Star
+                      key={i}
+                      className="w-5 h-5 fill-warm-gold text-warm-gold"
+                    />
                   ))}
                 </div>
                 <p className="text-muted-foreground mb-4 leading-relaxed">

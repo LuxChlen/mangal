@@ -8,21 +8,24 @@ const Footer = () => {
           {/* Brand */}
           <div>
             <h3 className="text-2xl font-bold font-['Playfair_Display'] fire-glow text-primary mb-4">
-              FireFlame Grill
+              Мангал
             </h3>
             <p className="text-muted-foreground">
-              Authentic shashlik and kebabs grilled to perfection over real charcoal.
+              Аутентичный шашлык и кебабы, приготовленные на настоящем древесном
+              угле.
             </p>
           </div>
 
           {/* Quick Links */}
           <div>
-            <h4 className="text-lg font-semibold text-foreground mb-4">Quick Links</h4>
+            <h4 className="text-lg font-semibold text-foreground mb-4">
+              Быстрые ссылки
+            </h4>
             <ul className="space-y-2">
-              {["Menu", "About", "Gallery", "Contact"].map((link) => (
+              {["Меню", "О нас", "Галерея", "Контакты"].map((link, i) => (
                 <li key={link}>
                   <a
-                    href={`#${link.toLowerCase()}`}
+                    href={["#menu", "#about", "#gallery", "#contact"][i]}
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
                     {link}
@@ -34,7 +37,9 @@ const Footer = () => {
 
           {/* Social Media */}
           <div>
-            <h4 className="text-lg font-semibold text-foreground mb-4">Follow Us</h4>
+            <h4 className="text-lg font-semibold text-foreground mb-4">
+              Подписывайтесь
+            </h4>
             <div className="flex gap-4">
               <a
                 href="#"
@@ -59,7 +64,7 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-border pt-8 text-center text-muted-foreground">
-          <p>&copy; 2024 FireFlame Grill. All rights reserved.</p>
+          <p>&copy; 2024 Мангал. Все права защищены.</p>
         </div>
       </div>
     </footer>
